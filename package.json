@@ -1,0 +1,16 @@
+{
+  "name": "mental-health-backend",
+  "version": "1.0.0",
+  "description": "Node/Express API for intelligent mental health detection (PHQ-9 + sentiment).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.13.13",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^4.19.2"
+  }
+}
